@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="รู้จัก 10 กลุ่มอาหารที่ควรจำกัดเพื่อสุขภาพที่ดีขึ้น พร้อมคำแนะนำการเลือกรับประทาน">
+  <title>HEALTH FOOD GUIDE | 10 อาหารที่ควรจำกัด</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="nav-wrap" id="home">
+    <nav class="nav container" aria-label="เมนูหลัก">
+      <a class="brand" href="#home" aria-label="HEALTH FOOD GUIDE หน้าแรก">
+        <span class="brand-mark"><i data-lucide="leaf"></i></span>
+        <span>HEALTH FOOD GUIDE</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="เปิดเมนู">
+        <i data-lucide="menu"></i>
+      </button>
+      <div class="nav-menu" id="nav-menu">
+        <a class="active" href="#home">Home</a>
+        <a href="#top10">Top 10</a>
+        <a href="#about">About</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> HEALTH &amp; NUTRITION</p>
+          <h1>10 อาหารที่อาจทำลายสุขภาพ หากรับประทานมากเกินไป</h1>
+          <p class="hero-lead">อาหารที่เรารับประทานทุกวัน อาจส่งผลต่อสุขภาพในระยะยาว มาทำความรู้จัก 10 กลุ่มอาหารที่ควรจำกัด และเรียนรู้ว่าทำไมเราจึงควรระมัดระวัง</p>
+          <a class="primary-button" href="#top10">สำรวจ 10 อันดับ <i data-lucide="arrow-down"></i></a>
+        </div>
+        <div class="hero-visual" aria-label="ภาพรวมอาหาร">
+          <figure class="hero-photo hero-photo-main">
+            <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="จานอาหารสดหลากหลายสำหรับการเลือกกินที่สมดุล" fetchpriority="high">
+          </figure>
+          <figure class="hero-photo hero-photo-top">
+            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&amp;fit=crop&amp;w=500&amp;q=88" alt="โดนัทขนมหวานหลากสี" fetchpriority="high">
+          </figure>
+          <figure class="hero-photo hero-photo-bottom">
+            <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&amp;fit=crop&amp;w=500&amp;q=88" alt="ชามบะหมี่กึ่งสำเร็จรูป" fetchpriority="high">
+          </figure>
+          <div class="visual-badge"><strong>10</strong><span>กลุ่มอาหาร<br>ควรระวัง</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ranking" id="top10">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span></span> KNOW WHAT YOU EAT</p>
+            <h2>Top 10 Food Ranking</h2>
+          </div>
+          <p>จัดอันดับเพื่อการนำเสนอความรู้เท่านั้น<br>ไม่ใช่การจัดลำดับความรุนแรงทางการแพทย์</p>
+        </div>
+
+        <div class="food-grid">
+          <article class="food-card">
+            <div class="rank">01</div>
+            <figure><img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="เครื่องดื่มที่มีน้ำตาลสูงและน้ำอัดลม" loading="lazy"></figure>
+            <div class="card-content"><p class="reason"><i data-lucide="droplets"></i> น้ำตาลและพลังงานสูง</p><h3>เครื่องดื่มที่มีน้ำตาลสูง</h3><p class="english">Sugar-Sweetened Beverages</p><p class="description">น้ำอัดลม ชาหวาน และเครื่องดื่มที่เติมน้ำตาลอาจเพิ่มพลังงานโดยไม่ทำให้อิ่มมากนัก การดื่มเป็นประจำในปริมาณสูงเพิ่มความเสี่ยงต่อภาวะน้ำหนักเกินและปัญหาสุขภาพจากการบริโภคน้ำตาลมากเกินไป</p></div>
+          </article>
+
+          <article class="food-card">
+            <div class="rank">02</div>
+            <figure><img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="เนื้อสัตว์แปรรูปเบคอนและไส้กรอก" loading="lazy"></figure>
+            <div class="card-content"><p class="reason"><i data-lucide="shield-alert"></i> เกลือและสารปรุงแต่ง</p><h3>เนื้อสัตว์แปรรูป</h3><p class="english">Processed Meat</p><p class="description">ไส้กรอก เบคอน แฮม และเนื้อรมควันมักมีเกลือและสารที่ใช้ในกระบวนการแปรรูป การบริโภคเนื้อแปรรูปเป็นประจำสัมพันธ์กับความเสี่ยงมะเร็งลำไส้ใหญ่และทวารหนักที่เพิ่มขึ้น</p></div>
+          </article>
+
+          <article class="food-card">
+            <div class="rank">03</div>
+            <figure><img src="https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="ไก่ทอดและอาหารทอดกรอบ" loading="lazy"></figure>
+            <div class="card-content"><p class="reason"><i data-lucide="flame"></i> ไขมันและพลังงานสูง</p><h3>อาหารทอดน้ำมันท่วม</h3><p class="english">Deep-Fried Foods</p><p class="description">ไก่ทอด เฟรนช์ฟรายส์ และของทอดต่าง ๆ อาจมีพลังงานและไขมันสูง โดยเฉพาะเมื่อใช้น้ำมันซ้ำ การรับประทานบ่อยเกินไปอาจส่งผลเสียต่อสุขภาพหัวใจและน้ำหนักตัว</p></div>
+          </article>
+
+          <article class="food-card">
+            <div class="rank">04</div>
+            <figure><img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="บะหมี่กึ่งสำเร็จรูปในชาม" loading="lazy"></figure>
+            <div class="card-content"><p class="reason"><i data-lucide="gauge"></i> โซเดียมและสารปรุงรสสูง</p><h3>บะหมี่กึ่งสำเร็จรูปโซเดียมสูง</h3><p class="english">High-Sodium Instant Noodles</p><p class="description">เครื่องปรุงสำเร็จรูปอาจมีโซเดียมสูง โดยเฉพาะเมื่อรับประทานน้ำซุปจนหมดและกินเป็นประจำ การได้รับโซเดียมมากเกินไปสัมพันธ์กับความดันโลหิตสูง</p></div>
+          </article>
+
+          <article class="food-card">
+            <div class="rank">05</div>
+            <figure><img src="https://images.unsplash.com/photo-1566478989037-eec170784d0b?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="มันฝรั่งทอดกรอบและขนมขบเคี้ยวรสเค็ม" loading="lazy"></figure>
+            <div class="card-content"><p class="reason"><i data-lucide="salt"></i> โซเดียมและพลังงานสูง</p><h3>ขนมขบเคี้ยวรสเค็ม</h3><p class="english">Salty Packaged Snacks</p><p class="description">มันฝรั่งทอดกรอบและขนมปรุงรสมักมีเกลือและพลังงานสูง แต่มีใยอาหารและสารอาหารจำเป็นค่อนข้างน้อย การรับประทานมากเกินไปอาจทำให้ได้รับโซเดียมเกินความต้องการ</p></div>
+          </article>
+
+          <article class="food-card">
+            <div class="rank">06</div>
+            <figure><img src="https://images.unsplash.com/photo-1582058091505-f87a2e55a40f?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="ลูกอมและขนมหวานหลากสี" loading="lazy"></figure>
+            <div class="card-content"><p class="reason"><i data-lucide="candy"></i> น้ำตาลอิสระสูง</p><h3>ขนมหวานและลูกอม</h3><p class="english">Candy and Sweets</p><p class="description">อาหารกลุ่มนี้มีน้ำตาลอิสระสูงและให้คุณค่าทางโภชนาการจำกัด การบริโภคบ่อย ๆ เพิ่มความเสี่ยงฟันผุและทำให้ได้รับน้ำตาลเกินความจำเป็น</p></div>
+          </article>
+
+          <article class="food-card">
+            <div class="rank">07</div>
+            <figure><img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="โดนัทและขนมอบหวาน" loading="lazy"></figure>
+            <div class="card-content"><p class="reason"><i data-lucide="wheat-off"></i> แป้งขัดสี น้ำตาล ไขมัน</p><h3>โดนัทและขนมอบหวาน</h3><p class="english">Doughnuts and Sweet Pastries</p><p class="description">โดนัทมักประกอบด้วยแป้งขัดสี น้ำตาล และไขมันในปริมาณสูง บางชนิดอาจมีไขมันทรานส์จากกระบวนการผลิต จึงควรตรวจสอบส่วนประกอบและจำกัดปริมาณ</p></div>
+          </article>
+
+          <article class="food-card">
+            <div class="rank">08</div>
+            <figure><img src="https://images.pexels.com/photos/1600711/pexels-photo-1600711.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="ซีเรียลอาหารเช้าในชามพร้อมนม" loading="lazy"></figure>
+            <div class="card-content"><p class="reason"><i data-lucide="tag"></i> ควรอ่านฉลากโภชนาการ</p><h3>ซีเรียลอาหารเช้าที่เติมน้ำตาลสูง</h3><p class="english">Sugary Breakfast Cereals</p><p class="description">ซีเรียลบางชนิดมีน้ำตาลเติมจำนวนมาก แม้ดูเหมือนอาหารเช้าที่สะดวก ควรตรวจสอบฉลากโภชนาการและเลือกชนิดที่มีน้ำตาลต่ำและใยอาหารสูง</p></div>
+          </article>
+
+          <article class="food-card">
+            <div class="rank">09</div>
+            <figure><img src="https://images.pexels.com/photos/958545/pexels-photo-958545.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=900" alt="อาหารแปรรูปพร้อมรับประทานในกล่อง" loading="lazy"></figure>
+            <div class="card-content"><p class="reason"><i data-lucide="package-minus"></i> โซเดียมและไขมันอิ่มตัวสูง</p><h3>อาหารแปรรูปพร้อมรับประทาน</h3><p class="english">Highly Processed Ready Meals</p><p class="description">อาหารสำเร็จรูปบางชนิดมีโซเดียม ไขมันอิ่มตัว และพลังงานสูง หากรับประทานเป็นประจำควรเพิ่มผักและอาหารสด เพื่อไม่ให้สารอาหารไม่สมดุล</p></div>
+          </article>
+
+          <article class="food-card">
+            <div class="rank">10</div>
+            <figure><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="ขนมอบและเบเกอรีหลายชนิด" loading="lazy"></figure>
+            <div class="card-content"><p class="reason"><i data-lucide="heart-pulse"></i> เสี่ยงต่อหัวใจและหลอดเลือด</p><h3>อาหารที่มีไขมันทรานส์จากอุตสาหกรรม</h3><p class="english">Industrial Trans-Fat Foods</p><p class="description">ไขมันทรานส์อาจพบในเบเกอรี่และอาหารทอดบางชนิดที่ใช้น้ำมันหรือไขมันผ่านกระบวนการบางประเภท ไขมันชนิดนี้เพิ่มความเสี่ยงโรคหัวใจและหลอดเลือด ควรหลีกเลี่ยง</p></div>
+          </article>
+        </div>
+
+        <p class="ranking-note"><i data-lucide="info"></i> ลำดับเหล่านี้เป็นการจัดลำดับเพื่อการนำเสนอความรู้ ไม่ใช่การจัดอันดับความรุนแรงทางการแพทย์ที่ผ่านการเปรียบเทียบโดยตรง</p>
+      </div>
+    </section>
+
+    <section class="tips" id="about">
+      <div class="container tips-layout">
+        <div class="tips-heading">
+          <p class="eyebrow"><span></span> HEALTHY HABITS</p>
+          <h2>กินอย่างไรให้สุขภาพดีขึ้น?</h2>
+          <p>เริ่มจากการปรับเล็กน้อยอย่างสม่ำเสมอ</p>
+        </div>
+        <div class="tip-list">
+          <article><span>01</span><div><i data-lucide="cup-soda"></i><p>ลดอาหารและเครื่องดื่มที่มีน้ำตาลสูง</p></div></article>
+          <article><span>02</span><div><i data-lucide="salt"></i><p>ลดการบริโภคโซเดียม</p></div></article>
+          <article><span>03</span><div><i data-lucide="salad"></i><p>เลือกอาหารสดและอาหารที่ผ่านกระบวนการน้อย</p></div></article>
+          <article><span>04</span><div><i data-lucide="wheat"></i><p>เพิ่มผัก ผลไม้ ธัญพืชไม่ขัดสี และโปรตีนคุณภาพ</p></div></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div><a class="brand footer-brand" href="#home"><span class="brand-mark"><i data-lucide="leaf"></i></span><span>HEALTH FOOD GUIDE</span></a><p>เว็บไซต์ให้ความรู้เพื่อช่วยให้เข้าใจอาหารที่ควรระมัดระวังและเลือกบริโภคอย่างสมดุล</p></div>
+      <div><h3>แหล่งอ้างอิงด้านสุขภาพ</h3><a href="https://www.who.int/health-topics/nutrition" target="_blank" rel="noopener">World Health Organization</a><a href="https://www.hsph.harvard.edu/nutritionsource/" target="_blank" rel="noopener">Harvard Nutrition Source</a></div>
+      <div class="copyright"><p>© 2026 HEALTH FOOD GUIDE</p><p>ให้ความรู้เพื่อสุขภาพที่ดีขึ้น</p></div>
+    </div>
+  </footer>
+</body>
+</html>
